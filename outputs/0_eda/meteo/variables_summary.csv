@@ -1,0 +1,13 @@
+variable,expected_unit,pct_nan,min,p1,median,p99,max
+temperature_2m_mean,°C,0.0,-31.94,-16.76,2.22,21.93,29.97
+temperature_2m_min,°C,0.0,-37.41,-20.49,-1.01,17.22,24.86
+temperature_2m_max,°C,0.0,-29.6,-13.91,5.59,27.2,37.73
+relative_humidity_2m_mean,%,0.0,4.33,24.29,72.62,97.96,100.0
+dew_point_2m_mean,°C,0.0,-42.83,-24.88,-2.64,15.03,23.94
+precipitation_sum,mm,0.0,0.0,0.0,0.3,41.2,270.8
+snowfall_sum,cm,0.0,0.0,0.0,0.0,19.32,94.01
+snow_depth_mean,m,46.91,0.0,0.0,0.03,2.28,4.06
+surface_pressure_mean,hPa,0.0,594.03,645.71,778.85,984.87,1012.76
+wind_speed_10m_mean,km/h,0.0,0.56,1.69,4.85,29.15,110.24
+cloud_cover_mean,%,0.0,0.0,0.0,59.42,100.0,100.0
+shortwave_radiation_mean,W/m²,0.0,2.71,25.04,172.46,367.96,421.33

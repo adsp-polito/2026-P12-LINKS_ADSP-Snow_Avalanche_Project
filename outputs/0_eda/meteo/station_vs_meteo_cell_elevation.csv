@@ -1,0 +1,39 @@
+id,name,elevation,meteo_cell_elevation,cell_minus_station_m
+4090,Saint-Christophe - Aeroporto,545.0,1141.0,596.0
+1630,Valpelline - Chosoz,1029.0,1502.0,473.0
+3110,Courmayeur - Dolonne,1200.0,1734.0,534.0
+3040,Gressoney-Saint-Jean - Bieltschocke,1370.0,1783.0,413.0
+1360,La Thuile - Villaret,1488.0,1939.0,451.0
+1140,Cogne - Lillaz,1613.0,2155.0,542.0
+3050,Champorcher - Petit-Mont-Blanc,1640.0,2169.0,529.0
+1270,Gressoney-la-Trinité - Eselbode,1642.0,2098.0,456.0
+3080,Nus - Saint-Barthélemy - Osservatorio,1675.0,2084.0,409.0
+1520,Rhêmes-Notre-Dame - Chanavey,1690.0,2361.0,671.0
+3060,Rhêmes-Notre-Dame - Chaudanne,1794.0,2361.0,567.0
+1620,Valgrisenche - Menthieu,1859.0,2318.0,459.0
+3070,Valsavarenche - Pont,1951.0,2565.0,614.0
+1040,Bionaz - Place Moulin,1979.0,2539.0,560.0
+3590,Valtournenche - Breuil Cervinia,1998.0,2199.0,201.0
+1440,Ollomont - By,2017.0,2106.0,89.0
+1590,Saint-Rhémy-en-Bosses - Crévacol,2018.0,2224.0,206.0
+1080,Chamois - Lac de Lou,2020.0,2005.0,-15.0
+1300,Gressoney-Saint-Jean - Weissmatten,2038.0,1783.0,-255.0
+1220,Courmayeur - Pré-de-Bard,2040.0,2559.0,519.0
+1730,Ayas - Alpe Aventine,2045.0,2095.0,50.0
+1200,Courmayeur - Mont de la Saxe,2110.0,1734.0,-376.0
+1670,Valsavarenche - Orvieille,2170.0,2518.0,348.0
+1500,Pré-Saint-Didier - Plan Praz,2177.0,2261.0,84.0
+1120,Champorcher - Rifugio Dondena,2181.0,2570.0,389.0
+1240,Fénis - Lavodilec,2250.0,2270.0,20.0
+2560,Gressoney-Saint-Jean - lago di Seebna,2270.0,2260.0,-10.0
+1160,Cogne - Grand-Crot,2279.0,2155.0,-124.0
+1250,Gressan - Pila-Leissé,2280.0,1994.0,-286.0
+1170,Courmayeur - Ferrachet,2290.0,2206.0,-84.0
+1600,Saint-Rhémy-en-Bosses - Gran San Bernardo,2360.0,2441.0,81.0
+1530,Rhêmes-Saint-Georges - Feleumaz,2362.0,2115.0,-247.0
+2530,Saint-Pierre - Lago delle Rane,2370.0,2347.0,-23.0
+1780,Gressoney-la-Trinité - Diga Gabiet,2373.0,2368.0,-5.0
+1340,La Thuile - La Grande Tête,2430.0,2434.0,4.0
+1700,Valtournenche - Lago Goillet,2541.0,2787.0,246.0
+1710,Valtournenche - Grandes Murailles,2566.0,2678.0,112.0
+1390,Morgex - Lavancher,2842.0,2470.0,-372.0

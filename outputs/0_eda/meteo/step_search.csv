@@ -1,0 +1,13 @@
+variable,step_month,mean_before,mean_after,step_in_anomaly_std,std_ratio_after_before
+wind_speed_10m_mean,2022-12,4.49,10.14,1.48,3.12
+snow_depth_mean,2023-03,0.21,0.55,1.31,0.92
+temperature_2m_min,2022-10,-2.2,0.71,0.89,0.97
+temperature_2m_mean,2022-05,1.22,4.13,0.59,0.98
+temperature_2m_max,2022-01,5.32,6.7,0.37,0.97
+relative_humidity_2m_mean,2021-12,72.44,67.76,-0.34,1.1
+dew_point_2m_mean,2022-05,-4.1,-1.92,0.31,0.93
+snowfall_sum,2020-01,1.64,0.97,-0.23,0.62
+cloud_cover_mean,2024-11,57.56,51.49,-0.23,1.11
+surface_pressure_mean,2022-01,787.18,788.71,0.23,1.0
+precipitation_sum,2020-01,4.2,3.59,-0.09,0.88
+shortwave_radiation_mean,2020-01,177.86,181.98,0.09,1.05
