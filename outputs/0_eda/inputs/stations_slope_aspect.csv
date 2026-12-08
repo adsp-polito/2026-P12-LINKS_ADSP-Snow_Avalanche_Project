@@ -1,0 +1,39 @@
+id,name,elevation,slope_deg,aspect_deg,aspect_dir
+1040,Bionaz - Place Moulin,1979.0,19.5,175.0,S
+1080,Chamois - Lac de Lou,2020.0,0.9,,flat
+1120,Champorcher - Rifugio Dondena,2181.0,8.2,51.0,NE
+1140,Cogne - Lillaz,1613.0,10.4,265.0,W
+1160,Cogne - Grand-Crot,2279.0,24.5,122.0,SE
+1170,Courmayeur - Ferrachet,2290.0,44.2,207.0,SW
+1200,Courmayeur - Mont de la Saxe,2110.0,2.1,123.0,SE
+1220,Courmayeur - Pré-de-Bard,2040.0,14.5,272.0,W
+1240,Fénis - Lavodilec,2250.0,12.6,82.0,E
+1250,Gressan - Pila-Leissé,2280.0,2.1,157.0,SE
+1270,Gressoney-la-Trinité - Eselbode,1642.0,7.0,276.0,W
+1300,Gressoney-Saint-Jean - Weissmatten,2038.0,4.2,356.0,N
+1340,La Thuile - La Grande Tête,2430.0,6.8,323.0,NW
+1360,La Thuile - Villaret,1488.0,11.7,273.0,W
+1390,Morgex - Lavancher,2842.0,24.6,201.0,S
+1440,Ollomont - By,2017.0,4.7,322.0,NW
+1500,Pré-Saint-Didier - Plan Praz,2177.0,21.6,123.0,SE
+1520,Rhêmes-Notre-Dame - Chanavey,1690.0,3.9,318.0,NW
+1530,Rhêmes-Saint-Georges - Feleumaz,2362.0,24.1,58.0,NE
+1590,Saint-Rhémy-en-Bosses - Crévacol,2018.0,23.8,158.0,S
+1600,Saint-Rhémy-en-Bosses - Gran San Bernardo,2360.0,10.4,182.0,S
+1620,Valgrisenche - Menthieu,1859.0,24.0,145.0,SE
+1630,Valpelline - Chosoz,1029.0,9.6,184.0,S
+1670,Valsavarenche - Orvieille,2170.0,11.6,359.0,N
+1700,Valtournenche - Lago Goillet,2541.0,13.0,161.0,S
+1710,Valtournenche - Grandes Murailles,2566.0,42.5,235.0,SW
+1730,Ayas - Alpe Aventine,2045.0,14.3,221.0,SW
+1780,Gressoney-la-Trinité - Diga Gabiet,2373.0,8.2,313.0,NW
+2530,Saint-Pierre - Lago delle Rane,2370.0,19.3,177.0,S
+2560,Gressoney-Saint-Jean - lago di Seebna,2270.0,17.0,271.0,W
+3040,Gressoney-Saint-Jean - Bieltschocke,1370.0,0.8,,flat
+3050,Champorcher - Petit-Mont-Blanc,1640.0,39.9,190.0,S
+3060,Rhêmes-Notre-Dame - Chaudanne,1794.0,13.1,120.0,SE
+3070,Valsavarenche - Pont,1951.0,8.6,68.0,E
+3080,Nus - Saint-Barthélemy - Osservatorio,1675.0,3.0,180.0,S
+3110,Courmayeur - Dolonne,1200.0,3.5,135.0,SE
+3590,Valtournenche - Breuil Cervinia,1998.0,10.1,313.0,NW
+4090,Saint-Christophe - Aeroporto,545.0,0.2,,flat

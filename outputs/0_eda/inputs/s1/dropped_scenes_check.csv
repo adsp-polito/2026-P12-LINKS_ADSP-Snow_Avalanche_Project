@@ -1,0 +1,21 @@
+group,date,nan_%,zero_%
+dropped (only in raw),2024-06-15,89.95553783512753,0.0
+dropped (only in raw),2024-03-23,89.6728164606667,0.0
+dropped (only in raw),2022-05-19,81.94328657556756,0.0
+dropped (only in raw),2021-03-15,89.6407988691145,0.0
+dropped (only in raw),2018-09-27,89.73020648326023,0.0
+dropped (only in raw),2016-06-09,86.31640629719574,0.0
+dropped (only in raw),2016-03-17,86.03791366124179,0.0
+dropped (only in raw),2019-02-06,89.69456425870213,0.0
+dropped (only in raw),2017-11-01,85.09369676320273,0.0
+dropped (only in raw),2016-10-31,86.16235939444465,0.0
+kept (in both),2016-07-31,0.0,0.0
+kept (in both),2021-09-16,0.0,0.0
+kept (in both),2016-01-21,0.0,0.0
+kept (in both),2023-08-29,4.632885087051602,0.0
+kept (in both),2024-05-14,0.0,0.0
+kept (in both),2019-07-23,0.0,0.0
+kept (in both),2025-06-14,0.0,0.0
+kept (in both),2018-08-15,0.0,0.0
+kept (in both),2022-12-08,4.611137289016154,0.0
+kept (in both),2020-10-21,0.0,0.0
