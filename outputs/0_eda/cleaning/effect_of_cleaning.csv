@@ -1,0 +1,39 @@
+,name,days_raw,days_target,days_lost,days_changed_vs_raw,max_change_vs_raw_cm,days_different_from_hourly,max_diff_from_hourly_cm
+4090,Saint-Christophe - Aeroporto,242,242,0,0,0.0,0,0.0
+1630,Valpelline - Chosoz,667,667,0,0,0.0,0,0.0
+3110,Courmayeur - Dolonne,748,748,0,1,2.5,0,0.0
+3040,Gressoney-Saint-Jean - Bieltschocke,921,921,0,0,0.0,0,0.0
+1360,La Thuile - Villaret,1038,1038,0,1,10.0,0,0.0
+1140,Cogne - Lillaz,1362,1362,0,1,2.5,0,0.0
+3050,Champorcher - Petit-Mont-Blanc,903,903,0,0,0.0,0,0.0
+1270,Gressoney-la-Trinité - Eselbode,1282,1282,0,0,0.0,0,0.0
+3080,Nus - Saint-Barthélemy - Osservatorio,1018,1018,0,0,0.0,0,0.0
+1520,Rhêmes-Notre-Dame - Chanavey,1193,1193,0,0,0.0,0,0.0
+3060,Rhêmes-Notre-Dame - Chaudanne,1477,1477,0,0,0.0,1,0.1
+1620,Valgrisenche - Menthieu,1234,1234,0,0,0.0,0,0.0
+3070,Valsavarenche - Pont,1419,1419,0,0,0.0,0,0.0
+1040,Bionaz - Place Moulin,1136,1136,0,0,0.0,1,0.2
+3590,Valtournenche - Breuil Cervinia,1620,1620,0,0,0.0,0,0.0
+1440,Ollomont - By,1662,1662,0,0,0.0,2,0.4
+1590,Saint-Rhémy-en-Bosses - Crévacol,1550,1544,6,0,0.0,0,0.0
+1080,Chamois - Lac de Lou,1618,1618,0,0,0.0,0,0.0
+1300,Gressoney-Saint-Jean - Weissmatten,1695,1695,0,0,0.0,0,0.0
+1220,Courmayeur - Pré-de-Bard,1495,1495,0,1,8.0,0,0.0
+1730,Ayas - Alpe Aventine,1501,1501,0,0,0.0,0,0.0
+1200,Courmayeur - Mont de la Saxe,1737,1737,0,0,0.0,0,0.0
+1670,Valsavarenche - Orvieille,1757,1757,0,0,0.0,1,0.1
+1500,Pré-Saint-Didier - Plan Praz,1838,1838,0,0,0.0,0,0.0
+1120,Champorcher - Rifugio Dondena,1669,1669,0,0,0.0,0,0.0
+1240,Fénis - Lavodilec,1709,1709,0,1,4.3,0,0.0
+2560,Gressoney-Saint-Jean - lago di Seebna,1888,1888,0,1,1.5,0,0.0
+1160,Cogne - Grand-Crot,1736,1736,0,0,0.0,0,0.0
+1250,Gressan - Pila-Leissé,1823,1823,0,1,2.0,0,0.0
+1170,Courmayeur - Ferrachet,1873,1873,0,1,5.2,0,0.0
+1600,Saint-Rhémy-en-Bosses - Gran San Bernardo,2037,2037,0,0,0.0,0,0.0
+1530,Rhêmes-Saint-Georges - Feleumaz,1945,1945,0,0,0.0,0,0.0
+2530,Saint-Pierre - Lago delle Rane,1447,1445,2,0,0.0,0,0.0
+1780,Gressoney-la-Trinité - Diga Gabiet,206,206,0,0,0.0,0,0.0
+1340,La Thuile - La Grande Tête,2005,2005,0,1,1.8,0,0.0
+1700,Valtournenche - Lago Goillet,1872,1872,0,0,0.0,0,0.0
+1710,Valtournenche - Grandes Murailles,2144,2144,0,0,0.0,2,0.3
+1390,Morgex - Lavancher,2161,2161,0,0,0.0,3,0.2

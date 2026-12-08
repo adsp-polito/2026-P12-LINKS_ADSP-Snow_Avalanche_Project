@@ -1,0 +1,39 @@
+id,name,hourly_values,neg_to_zero,neg_to_nan,too_high_to_nan,spike_to_nan,step_candidates,manual_nan
+4090,Saint-Christophe - Aeroporto,5924,1,0,0,0,0,0
+1630,Valpelline - Chosoz,34793,123,0,0,0,0,0
+3110,Courmayeur - Dolonne,39776,18,0,0,0,0,0
+3040,Gressoney-Saint-Jean - Bieltschocke,49904,4,0,0,0,0,0
+1360,La Thuile - Villaret,58866,16,0,0,0,0,0
+1140,Cogne - Lillaz,70839,27,0,0,0,0,0
+3050,Champorcher - Petit-Mont-Blanc,51093,10,0,0,0,0,0
+1270,Gressoney-la-Trinité - Eselbode,69659,4,0,0,0,0,0
+3080,Nus - Saint-Barthélemy - Osservatorio,31088,31,0,0,0,0,0
+1520,Rhêmes-Notre-Dame - Chanavey,59855,1,0,0,0,0,0
+3060,Rhêmes-Notre-Dame - Chaudanne,79680,8,0,0,1,0,0
+1620,Valgrisenche - Menthieu,57529,7,0,0,0,0,0
+3070,Valsavarenche - Pont,69975,16,0,0,0,0,0
+1040,Bionaz - Place Moulin,67845,412,0,0,22,2,0
+3590,Valtournenche - Breuil Cervinia,61450,16,0,0,0,0,0
+1440,Ollomont - By,76778,9,0,0,3,0,0
+1590,Saint-Rhémy-en-Bosses - Crévacol,82665,3,0,0,1,1,129
+1080,Chamois - Lac de Lou,73367,17,0,0,0,0,0
+1300,Gressoney-Saint-Jean - Weissmatten,88081,0,0,0,0,0,0
+1220,Courmayeur - Pré-de-Bard,78295,54,0,0,0,0,0
+1730,Ayas - Alpe Aventine,61425,20,0,0,0,0,0
+1200,Courmayeur - Mont de la Saxe,95776,4,0,0,1,1,0
+1670,Valsavarenche - Orvieille,91857,7,0,0,1,0,0
+1500,Pré-Saint-Didier - Plan Praz,98502,2,0,0,0,0,0
+1120,Champorcher - Rifugio Dondena,75321,1,0,0,0,0,0
+1240,Fénis - Lavodilec,83408,27,0,0,0,0,0
+2560,Gressoney-Saint-Jean - lago di Seebna,76289,31,0,0,0,0,0
+1160,Cogne - Grand-Crot,86509,4,0,0,0,0,0
+1250,Gressan - Pila-Leissé,83383,12,0,0,0,0,0
+1170,Courmayeur - Ferrachet,97960,13,0,0,1,0,0
+1600,Saint-Rhémy-en-Bosses - Gran San Bernardo,94833,0,0,0,1,1,0
+1530,Rhêmes-Saint-Georges - Feleumaz,93813,11,0,0,0,0,0
+2530,Saint-Pierre - Lago delle Rane,64170,919,2,0,2,0,21
+1780,Gressoney-la-Trinité - Diga Gabiet,6357,0,0,0,0,0,0
+1340,La Thuile - La Grande Tête,104728,16,0,0,0,0,0
+1700,Valtournenche - Lago Goillet,94031,11,0,0,0,1,0
+1710,Valtournenche - Grandes Murailles,103433,52,0,0,3,0,0
+1390,Morgex - Lavancher,108845,41,0,0,2,0,0
