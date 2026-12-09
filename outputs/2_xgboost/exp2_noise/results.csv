@@ -1,0 +1,4 @@
+horizon,target,n_train,n_validation,n_test,n_features,best_validation_rmse,test_rmse,test_mae,test_r2,best_parameters,add_meteo_noise,noise_scale,noise_mode,noise_seed
+t+1,target_t1,30226,5976,12877,48,37.382114000509766,34.213440391965925,24.770637933087244,0.7116469414639734,"{'n_estimators': 300, 'max_depth': 3, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 1}",True,1.0,train_and_eval,42
+t+2,target_t2,30224,5971,12877,59,35.930559189998185,32.53186386858603,23.242081911621728,0.7392670429327695,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 1}",True,1.0,train_and_eval,42
+t+3,target_t3,30209,5968,12879,70,36.21491814461272,32.601232660941186,23.22426912373351,0.7381378065832679,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 1}",True,1.0,train_and_eval,42
