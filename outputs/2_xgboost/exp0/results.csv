@@ -1,0 +1,4 @@
+horizon,target,n_train,n_validation,n_test,n_features,best_validation_rmse,test_rmse,test_mae,test_r2,best_parameters
+t+1,target_t1,30226,5976,12877,37,32.05249060230958,45.531420076332125,32.970578016206495,0.48931458061445343,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 1}"
+t+2,target_t2,30224,5971,12877,48,31.258645668774932,45.71183517524686,33.13844427816884,0.4852037771615173,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 1}"
+t+3,target_t3,30209,5968,12879,59,31.073626034495724,45.392456562440785,32.80013299385255,0.4923409505068205,"{'n_estimators': 300, 'max_depth': 5, 'learning_rate': 0.05, 'subsample': 0.8, 'colsample_bytree': 0.8, 'min_child_weight': 1}"
